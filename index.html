@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Shilpi Ahuja — DevOps / DevSecOps</title>
+	<meta name="description" content="DevOps/DevSecOps engineer portfolio: cloud, Kubernetes, IaC, CI/CD." />
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+	<header class="container header">
+		<div>
+			<p class="kicker">DevOps / DevSecOps Engineer</p>
+			<h1>Shilpi Ahuja</h1>
+			<p class="subtitle">Cloud • Kubernetes • Terraform • CI/CD • Security</p>
+			<div class="cta">
+				<a class="btn" href="#projects">Projects</a>
+				<a class="btn ghost" href="#contact">Contact</a>
+			</div>
+			<ul class="links">
+				<li><a href="https://www.linkedin.com/in/your-handle" target="_blank" rel="noreferrer">LinkedIn</a></li>
+				<li><a href="https://github.com/shilpiahuja" target="_blank" rel="noreferrer">GitHub</a></li>
+				<li><a href="resume.pdf" target="_blank" rel="noreferrer">Resume</a></li>
+			</ul>
+		</div>
+	</header>
+
+	<main class="container">
+		<section id="about" class="section">
+			<h2>About</h2>
+			<p>
+				I’m a DevOps / DevSecOps engineer focused on building reliable delivery pipelines and secure cloud platforms.
+				I work across Kubernetes, infrastructure as code, CI/CD, observability, and security practices.
+			</p>
+			<ul class="chips">
+				<li>Azure</li>
+				<li>GCP</li>
+				<li>Kubernetes</li>
+				<li>Terraform</li>
+				<li>GitLab CI</li>
+				<li>Helm</li>
+				<li>SonarQube</li>
+				<li>Security Scanning</li>
+			</ul>
+		</section>
+
+		<section id="skills" class="section">
+			<h2>Skills</h2>
+			<div class="grid">
+				<div class="card">
+					<h3>Cloud & Platform</h3>
+					<p>Landing zones, networking, IAM, cluster operations, cost guardrails.</p>
+				</div>
+				<div class="card">
+					<h3>CI/CD</h3>
+					<p>Pipeline design, GitOps patterns, release strategies, artifact management.</p>
+				</div>
+				<div class="card">
+					<h3>DevSecOps</h3>
+					<p>SAST, secret scanning, container scanning, policy as code, supply chain controls.</p>
+				</div>
+				<div class="card">
+					<h3>Observability</h3>
+					<p>SLIs/SLOs, logs/metrics/traces, alert hygiene, runbooks.</p>
+				</div>
+			</div>
+		</section>
+
+		<section id="projects" class="section">
+			<h2>Projects</h2>
+			<div class="stack">
+				<article class="project">
+					<h3>Cloud Migration Program</h3>
+					<p class="meta">Azure/GCP • Terraform • Kubernetes</p>
+					<p>
+						Built standardized IaC modules and deployment patterns to accelerate migration.
+						Improved repeatability and reduced configuration drift.
+					</p>
+					<ul>
+						<li>Highlights: landing zone baseline, cluster bootstrap automation, guardrails</li>
+						<li>Outcome: faster environment provisioning and more consistent deployments</li>
+					</ul>
+				</article>
+
+				<article class="project">
+					<h3>Internal “Manage My Team” Chatbot POC</h3>
+					<p class="meta">Automation • Knowledge workflows</p>
+					<p>
+						Prototyped an internal assistant experience to answer questions and streamline routine team tasks.
+					</p>
+					<ul>
+						<li>Highlights: workflow mapping, data access patterns, security considerations</li>
+					</ul>
+				</article>
+			</div>
+		</section>
+
+		<section id="certs" class="section">
+			<h2>Certifications</h2>
+			<ul>
+				<li>Certification 1 (Year)</li>
+				<li>Certification 2 (Year)</li>
+			</ul>
+		</section>
+
+		<section id="contact" class="section">
+			<h2>Contact</h2>
+			<p>
+				Email: <a href="mailto:you@example.com">you@example.com</a>
+				<br />Location: Gurugram, India
+			</p>
+		</section>
+	</main>
+
+	<footer class="container footer">
+		<p>© <span id="year"></span> Your Name. Built with plain HTML/CSS.</p>
+	</footer>
+
+	<script>
+		document.getElementById('year').textContent = new Date().getFullYear();
+	</script>
+</body>
+</html>
