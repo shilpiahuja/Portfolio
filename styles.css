@@ -1,0 +1,51 @@
+:root{
+	--bg:#0b1020;
+	--card:#111a33;
+	--text:#e8ecff;
+	--muted:#b9c2ff;
+	--accent:#6ee7ff;
+	--border:rgba(232,236,255,.12);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+	font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+	background:radial-gradient(1200px 600px at 20% 10%, rgba(110,231,255,.12), transparent 60%),
+				 radial-gradient(900px 500px at 80% 20%, rgba(185,194,255,.10), transparent 60%),
+				 var(--bg);
+	color:var(--text);
+	line-height:1.6;
+}
+.container{max-width:980px;margin:0 auto;padding:28px 18px}
+.header{padding-top:64px;padding-bottom:24px}
+.kicker{color:var(--accent);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.85rem;margin:0 0 10px}
+h1{font-size:3rem;line-height:1.1;margin:0 0 10px}
+.subtitle{margin:0 0 18px;color:var(--muted)}
+.section{margin:34px 0}
+h2{font-size:1.35rem;margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media (max-width: 720px){
+	.grid{grid-template-columns:1fr}
+	h1{font-size:2.3rem}
+}
+.card, .project{
+	background:rgba(17,26,51,.72);
+	border:1px solid var(--border);
+	backdrop-filter: blur(10px);
+	border-radius:14px;
+	padding:16px 16px;
+}
+.card h3{margin:0 0 6px;font-size:1.05rem}
+.card p{margin:0;color:var(--muted)}
+.stack{display:flex;flex-direction:column;gap:14px}
+.project h3{margin:0 0 4px}
+.meta{margin:0 0 10px;color:var(--muted);font-size:.95rem}
+.chips{list-style:none;padding:0;margin:12px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{border:1px solid var(--border);border-radius:999px;padding:6px 10px;color:var(--muted);font-size:.92rem}
+.links{list-style:none;padding:0;margin:16px 0 0;display:flex;gap:14px;flex-wrap:wrap}
+.links a{color:var(--text);text-decoration:none;border-bottom:1px dashed rgba(232,236,255,.35)}
+.links a:hover{border-bottom-color:var(--accent)}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 0}
+.btn{display:inline-block;padding:10px 14px;border-radius:12px;background:var(--accent);color:#061018;text-decoration:none;font-weight:700}
+.btn.ghost{background:transparent;border:1px solid rgba(110,231,255,.55);color:var(--text)}
+.footer{padding-top:10px;padding-bottom:40px;color:rgba(232,236,255,.65)}
